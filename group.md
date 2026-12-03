@@ -16,11 +16,11 @@ title: Research Group
 
   <!-- Profile 1: Eva Laffont -->
   <div style="display: flex; align-items: flex-start;">
-    <div style="width: 125px !important; height: 125px !important; min-width: 125px !important; max-width: 125px !important; min-height: 125px !important; max-height: 125px !important; background-image: url({{ 'assets/images/headshot_Eva.jpg' | relative_url }}) !important; background-size: cover !important; background-position: center !important; background-repeat: no-repeat !important; margin-right: 20px; border-radius: 4px; box-shadow: 0 1px 3px rgba(0,0,0,0.15);"></div>
+    <div style="width: 125px !important; height: 125px !important; min-width: 125px !important; max-width: 125px !important; min-height: 125px !important; max-height: 125px !important; background-image: url({{ 'assets/images/headshot_Dulanjith.jpg' | relative_url }}) !important; background-size: cover !important; background-position: center !important; background-repeat: no-repeat !important; margin-right: 20px; border-radius: 4px; box-shadow: 0 1px 3px rgba(0,0,0,0.15);"></div>
     <div style="flex: 1; text-align: justify;">
-      <span style="font-weight: bold; font-size: 1.1em; color: #2b2b2b;">Eva Laffont</span> — (B.S. Chemical Engineering, École Nationale Supérieure de Chimie de Mulhouse)
+      <span style="font-weight: bold; font-size: 1.1em; color: #2b2b2b;">Dulanjith Fernando</span> — (B.S. Chemistry (Honours), University of Sri Jayewardenepura)
       <br>
-      <span style="text-decoration: underline;">Research areas:</span> Computational Biophysics
+      <span style="text-decoration: underline;">Research areas:</span> Computational Chemistry and Materials
     </div>
   </div>
   <!-- Profile 2: Madison Martin Erickson -->
